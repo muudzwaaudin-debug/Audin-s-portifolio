@@ -1,1 +1,377 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audin Muudzwa | Engineering Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #263445;
+    line-height: 1.6;
+}
+
+header {
+    background: #10243a;
+    color: white;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: orange;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.home {
+    background: linear-gradient(120deg, #10243a, #1e5278);
+    color: white;
+    padding: 110px 8%;
+}
+
+.home h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.home h3 {
+    color: orange;
+}
+
+.home p {
+    max-width: 650px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: orange;
+    color: #10243a;
+    padding: 12px 25px;
+    margin-top: 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #10243a;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: white;
+}
+
+.skills {
+    background: #edf2f6;
+}
+
+.skill-container,
+.project-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill-box,
+.project-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid orange;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.skill-box h3,
+.project-box h3 {
+    color: #1e5278;
+    margin-bottom: 10px;
+}
+
+.project-box {
+    border-left: none;
+    border-top: 4px solid orange;
+}
+
+.certifications {
+    background: #edf2f6;
+}
+
+.cert-box {
+    background: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid orange;
+}
+
+.contact {
+    background: #10243a;
+    color: white;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact a {
+    color: orange;
+    text-decoration: none;
+}
+
+footer {
+    background: #091827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<nav>
+
+<div class="logo">
+AUDIN <span>MUUDZWA</span>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certifications">Certificates</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+<h3>CHEMICAL ENGINEERING PORTFOLIO</h3>
+
+<h1>Audin Muudzwa</h1>
+
+<p>
+Chemical Engineering student passionate about
+engineering innovation, sustainable technology,
+programming and practical problem-solving.
+</p>
+
+<a href="#projects" class="btn">
+Explore My Projects
+</a>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+My name is Audin Muudzwa, and I am a Chemical
+Engineering student interested in engineering,
+technology and innovation.
+
+I enjoy applying engineering principles to solve
+real-world problems through sustainable materials,
+automation and technological development.
+
+My goal is to become a skilled engineer who
+contributes to sustainable industrial and
+technological development.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skill-container">
+
+<div class="skill-box">
+<h3>Python</h3>
+<p>Programming and problem-solving.</p>
+</div>
+
+<div class="skill-box">
+<h3>C Programming</h3>
+<p>Programming logic and computational thinking.</p>
+</div>
+
+<div class="skill-box">
+<h3>MATLAB</h3>
+<p>Engineering calculations and simulation.</p>
+</div>
+
+<div class="skill-box">
+<h3>Fusion 360</h3>
+<p>3D modelling and engineering design.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+<h2 class="section-title">Engineering Projects</h2>
+
+<div class="project-container">
+
+<div class="project-box">
+<h3>Bioplastic Project</h3>
+<p>
+Exploring biodegradable materials as sustainable
+alternatives to conventional plastics.
+</p>
+</div>
+
+<div class="project-box">
+<h3>Waste Management</h3>
+<p>
+Exploring practical approaches to waste handling,
+environmental protection and sustainability.
+</p>
+</div>
+
+<div class="project-box">
+<h3>Smart Motion Sensing Bin</h3>
+<p>
+An automated waste bin project using sensors
+to improve convenience and waste disposal.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="certifications" id="certifications">
+
+<h2 class="section-title">
+Certifications & Activities
+</h2>
+
+<div class="cert-box">
+<h3>MATLAB Certification</h3>
+</div>
+
+<div class="cert-box">
+<h3>Microsoft Excel Certification</h3>
+</div>
+
+<div class="cert-box">
+<h3>IGEN Green Day</h3>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<p>
+Email:
+<a href="mailto:muudzwaaudin@gmail.com">
+muudzwaaudin@gmail.com
+</a>
+</p>
+
+<br>
+
+<p>
+Phone:
+<a href="tel:+917708590717">
++91 77085 90717
+</a>
+</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 Audin Muudzwa
+</p>
+
+<p>
+Engineering | Innovation | Sustainability
+</p>
+
+</footer>
+
+</body>
+</html>
+
